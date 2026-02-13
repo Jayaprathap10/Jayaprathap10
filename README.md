@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Jayaprathap 👋
 
-<!--
-**Jayaprathap10/Jayaprathap10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 AI & Data Science Student  
+💡 Interested in AI, IoT, and Software Development  
+🛠 Skilled in Java, Machine Learning & IoT  
+🚀 Building real-world AI solutions
 
-Here are some ideas to get you started:
+## 🔧 Tech Stack
+- Java
+- Python (if you know basics, add it)
+- Machine Learning
+- IoT
+- Figma
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Projects
+- AI Road Accident Detection (YOLO + CNN)
+- Smart Home Automation
+- Crypto Mining UI/UX
+
+📫 Reach me: jayaprathapjai2003@gmail.com
