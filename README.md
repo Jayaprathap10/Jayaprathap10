@@ -21,6 +21,8 @@
 🔹 AI Road Accident Detection (YOLO + CNN)  
 🔹 Advanced Time Series Forecasting (Stacked LSTM)  
 🔹 Smart Home Automation System  
+[AI Road Accident Detection (YOLO + CNN)](https://github.com/Jayaprathap10/ai-road-accident-detection.git)
+
 
 ---
 
