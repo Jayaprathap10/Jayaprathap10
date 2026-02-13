@@ -1,20 +1,29 @@
 # Hi, I'm Jayaprathap 👋
 
 🎓 AI & Data Science Student  
-💡 Interested in AI, IoT, and Software Development  
+💡 Passionate about AI, IoT & Software Development  
 🛠 Skilled in Java, Machine Learning & IoT  
-🚀 Building real-world AI solutions
+🚀 Focused on building real-world AI solutions  
+
+---
 
 ## 🔧 Tech Stack
 - Java
-- Python (if you know basics, add it)
+- Python
 - Machine Learning
+- TensorFlow / Keras
 - IoT
 - Figma
 
-## 📌 Projects
-- AI Road Accident Detection (YOLO + CNN)
-- Smart Home Automation
-- Crypto Mining UI/UX
+---
 
-📫 Reach me: jayaprathapjai2003@gmail.com
+## 📌 Featured Projects
+🔹 AI Road Accident Detection (YOLO + CNN)  
+🔹 Advanced Time Series Forecasting (Stacked LSTM)  
+🔹 Smart Home Automation System  
+
+---
+
+## 📫 Contact
+📧 jayaprathapjai2003@gmail.com  
+🔗 LinkedIn: linkedin.com/in/jayaprathap-p
